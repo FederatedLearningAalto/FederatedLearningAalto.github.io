@@ -124,6 +124,8 @@ div.blockcontent { border: 1px solid silver; padding: 0.3em 0.5em; }
 div.infoblock > div.blockcontent { background: #ffffee; }
 div.infoblock p { margin-bottom: 0em; }
 div.infoblock p + p { margin-top: 0.8em; }
+div.infoblock ul { margin-top: 0.6em; margin-bottom: 0.8em; }
+div.infoblock li { margin-bottom: 0.4em; }
 
 table.imgtable, table.imgtable td { border: none; text-align: left; }
 
