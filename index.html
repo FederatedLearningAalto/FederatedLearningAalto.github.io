@@ -29,10 +29,10 @@
   "courseCode": "CS-E4740",
   "url": "https://federatedlearningaalto.github.io/",
   "image": "https://federatedlearningaalto.github.io/og-card.png",
-  "description": "A graduate course on federated learning: training machine learning models across devices that never share their raw data. Covers the empirical-graph formulation, generalized total variation minimization, FedGD and FedAvg, federated clustering, robustness to poisoning, differential privacy, and the GDPR and EU AI Act obligations that apply to federated systems.",
+  "description": "A graduate course on federated learning: collaborative model training with decentralized data and computation. Covers federated learning networks, generalized total variation minimization, FedGD, FedRelax and FedAvg, robust aggregation, differential privacy, secure communication, and legal obligations for federated learning systems.",
   "inLanguage": "en",
   "isAccessibleForFree": true,
-  "teaches": ["federated learning", "distributed optimization", "differential privacy", "privacy-preserving machine learning"],
+  "teaches": ["federated learning", "federated learning networks", "generalized total variation minimization", "differential privacy", "robust aggregation"],
   "provider": {
     "@type": "CollegeOrUniversity",
     "name": "Aalto University",
@@ -129,26 +129,27 @@ follow-along track</a>. It takes a minute and carries no obligation.</li>
 
 <h2 id="description">Catalog description</h2>
 
-<p>Federated learning trains machine learning models across many devices that never share
-their raw data. The course builds it from a single design principle: a federated system
-is a graph whose nodes hold local datasets, and the algorithms &mdash; FedGD, FedAvg,
-FedProx, clustered federated learning &mdash; follow from applying different optimization
-methods to generalized total variation minimization over that graph.</p>
+<p>Federated learning (FL) trains machine learning models collaboratively using
+decentralized data and computation. In an FL system, devices retain their raw local data
+and exchange information such as model parameters or gradients. The course represents
+their possible collaborations as an FL network: a weighted graph whose nodes are devices
+with local datasets. Generalized total variation minimization (GTVMin) couples the model
+parameters of neighboring devices. The course derives FedGD and FedRelax for GTVMin and
+compares them with FedAvg, FedProx and clustered FL.</p>
 
-<p>The course then takes the parts that actually stop practitioners: how many training
-rounds buy how much accuracy, how to find which devices should learn together when you
-cannot see their data, how many malicious participants a protocol survives, what
-differential privacy costs in utility, and when an exchanged model parameter is still
-personal data under the GDPR and the EU AI Act.</p>
+<p>The course asks how validation error changes with communication rounds; how differences
+among local datasets affect collaboration; how robust aggregation withstands poisoning
+attacks; how differential privacy affects model performance; and when shared model
+parameters are personal data under the GDPR. It also examines obligations that may apply
+under the EU AI Act.</p>
 
 <h2 id="objectives">Objectives</h2>
 
 <p>On completion, students can</p>
 <ul>
-<li>model federated learning applications using graphs;</li>
-<li>use total variation minimization as a design principle for federated learning;</li>
-<li>design federated learning algorithms by applying optimization methods to total
-variation minimization;</li>
+<li>represent FL systems as weighted graphs (FL networks);</li>
+<li>use GTVMin to couple local models in an FL network;</li>
+<li>derive FL algorithms by applying optimization methods to GTVMin;</li>
 <li>analyze the computational and statistical properties of federated learning algorithms.</li>
 </ul>
 
@@ -204,10 +205,11 @@ course also draws on <i>Machine Learning: The Basics</i> (Springer, 2022) for th
 first lecture.</p>
 
 <p>Terminology and notation follow the
-<a href="https://dictionaryofml.org"><i>Dictionary of Applied Machine Learning</i></a> &mdash;
-one page per term, most of them with a Python demo that runs in the browser. It is the same
-glossary the slides link by QR code, and it is worth a look before the course starts if you
-learned this material under different notation.</p>
+<a href="https://dictionaryofml.org"><i>Dictionary of Applied Machine Learning</i></a>.
+Its entries for <a href="https://dictionaryofml.org/terms/loss.html">loss</a>,
+<a href="https://dictionaryofml.org/terms/valerr.html">validation error</a> and
+<a href="https://dictionaryofml.org/terms/baseline.html">baseline</a> are useful when
+planning a project.</p>
 
 <h2 id="requirements">Requirements and grading (tentative)</h2>
 
@@ -232,13 +234,21 @@ through Sisu or through Unite!.</p>
 <!-- BEGIN generated:assignments -->
 <p><b>Tentative.</b> Four graded assignments are milestones of one student-chosen FL application, worth 40 points in total. Each covers three lectures; the public FMI example and checked practice notebooks provide a starting point. Dates and content may still change before the course starts.</p>
 
+<p>For comparisons, a <a href="https://dictionaryofml.org/terms/baseline.html">baseline</a>
+provides a reference performance. <a href="https://dictionaryofml.org/terms/valerr.html">Validation
+error</a> is the average <a href="https://dictionaryofml.org/terms/loss.html">loss</a> on a
+separate <a href="https://dictionaryofml.org/terms/valset.html">validation set</a>.
+Choose a loss suited to the task: <a href="https://dictionaryofml.org/terms/accuracy.html">accuracy</a>
+applies to classification. Keep a <a href="https://dictionaryofml.org/terms/testset.html">test
+set</a> separate for the final comparison.</p>
+
 <div class="tablewrap">
 <table>
 <tr><th scope="col">Project assignment</th><th scope="col">Lectures</th><th scope="col">Opens</th><th scope="col">Due</th></tr>
-<tr><td>A1 · Scope, data and graph</td><td>L1&ndash;L3: define the chosen application, local datasets, graph, GTVMin objective, local baseline and evaluation target</td><td>Monday 1 March 2027</td><td>Sunday 21 March 2027</td></tr>
-<tr><td>A2 · Working algorithm</td><td>L4&ndash;L6: derive and implement an update for the chosen model; reuse A1's local baseline in a first FL comparison</td><td>Wednesday 10 March 2027</td><td>Sunday 4 April 2027</td></tr>
-<tr><td>A3 · FL-specific stress test</td><td>L7&ndash;L9: test one relevant heterogeneity, privacy, adversarial or communication constraint and defend the design choice</td><td>Monday 22 March 2027</td><td>Sunday 18 April 2027</td></tr>
-<tr><td>A4 · Evaluation and deployment</td><td>L10&ndash;L12: complete comparative experiments, cost analysis, legal/deployment check and report skeleton</td><td>Wednesday 7 April 2027</td><td>Sunday 25 April 2027</td></tr>
+<tr><td>A1 · Scope, data and graph</td><td>L1&ndash;L3: define the application, local datasets, FL network, GTVMin objective, local-only baseline, validation set and loss function</td><td>Monday 1 March 2027</td><td>Sunday 21 March 2027</td></tr>
+<tr><td>A2 · Working algorithm</td><td>L4&ndash;L6: derive and implement a model-parameter update; compare it with A1's local-only baseline</td><td>Wednesday 10 March 2027</td><td>Sunday 4 April 2027</td></tr>
+<tr><td>A3 · FL-specific stress test</td><td>L7&ndash;L9: measure the effect of differences among local datasets, a poisoning attack, differential privacy or limited communication; justify one design choice</td><td>Monday 22 March 2027</td><td>Sunday 18 April 2027</td></tr>
+<tr><td>A4 · Evaluation and deployment</td><td>L10&ndash;L12: compare models on the test set, analyze computation and communication costs, check legal and deployment assumptions, and outline the report</td><td>Wednesday 7 April 2027</td><td>Sunday 25 April 2027</td></tr>
 </table>
 </div>
 <!-- END generated:assignments -->
