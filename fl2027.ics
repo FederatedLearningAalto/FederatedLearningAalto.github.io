@@ -1,0 +1,514 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//Aalto University//CS-E4740 Federated Learning 2027//EN
+X-WR-CALNAME:CS-E4740 Federated Learning, spring 2027
+X-WR-TIMEZONE:Europe/Helsinki
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Helsinki
+BEGIN:STANDARD
+DTSTART:19701025T040000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:EET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:EEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fl2027-L01@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270301T161500
+DTEND;TZID=Europe/Helsinki:20270301T180000
+SUMMARY:L1 From ML to FL (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L1 stream + Q&A\, 
+ then TA session\; project brief in logistics clip.\nBlock 1: Get an FL App
+  Running (L1-L6).\nDeveloper's question: One user\, little data: how good 
+ is the personal estimate\, whose readings could help — and who can this 
+ device even talk to?\nChannel: https://www.youtube.com/@alexjung111\nDates
+  and material: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L02@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270303T161500
+DTEND;TZID=Europe/Helsinki:20270303T180000
+SUMMARY:L2 Generalized Total Variation Minimization (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L2 stream + Q&A\, 
+ then TA session.\nBlock 1: Get an FL App Running (L1-L6).\nDeveloper's que
+ stion: What\, exactly\, should the network compute — and what does pooli
+ ng cost each user?\nChannel: https://www.youtube.com/@alexjung111\nDates a
+ nd material: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L03@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270308T161500
+DTEND;TZID=Europe/Helsinki:20270308T180000
+SUMMARY:L3 Fixed Point Methods for GTVMin (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L3 stream + Q&A\, 
+ then TA session.\nBlock 1: Get an FL App Running (L1-L6).\nDeveloper's que
+ stion: What is a device actually computing when a message arrives?\nChanne
+ l: https://www.youtube.com/@alexjung111\nDates and material: https://feder
+ atedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L04@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270310T161500
+DTEND;TZID=Europe/Helsinki:20270310T180000
+SUMMARY:L4 Gradient Methods for GTVMin (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L4 stream + Q&A\, 
+ then TA session.\nBlock 1: Get an FL App Running (L1-L6).\nDeveloper's que
+ stion: The closed form is gone the moment I change the model — now what?
+ \nChannel: https://www.youtube.com/@alexjung111\nDates and material: https
+ ://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L05@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270315T161500
+DTEND;TZID=Europe/Helsinki:20270315T180000
+SUMMARY:L5 Synchronous FL Algorithms (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L5 stream + Q&A\, 
+ then TA session.\nBlock 1: Get an FL App Running (L1-L6).\nDeveloper's que
+ stion: Which protocol do I ship\, how many rounds\, and what does it cost 
+ the battery?\nChannel: https://www.youtube.com/@alexjung111\nDates and mat
+ erial: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L06@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270317T161500
+DTEND;TZID=Europe/Helsinki:20270317T180000
+SUMMARY:L6 Asynchronous FL Algorithms (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L6 stream + Q&A\, 
+ then drop-in.\nBlock 1: Get an FL App Running (L1-L6).\nDeveloper's questi
+ on: Phones sleep\, lose signal and change networks. Which of L5's protocol
+ s still converges when nobody shares a clock?\nChannel: https://www.youtub
+ e.com/@alexjung111\nDates and material: https://federatedlearningaalto.git
+ hub.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L07@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270322T161500
+DTEND;TZID=Europe/Helsinki:20270322T180000
+SUMMARY:L7 Authentication\, Encryption\, and Secure Aggregation (stream + Q
+ &A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L7 stream + Q&A\, 
+ then TA session.\nBlock 2: Make It Survive Audits (L7-L9).\nDeveloper's qu
+ estion: A message with w^(i'\,t) arrives at device i\, and my backend adds
+  up everyone's. Who sent it\, who could read it on the way — and can the
+  mailbox add what it cannot read?\nChannel: https://www.youtube.com/@alexj
+ ung111\nDates and material: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L08@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270324T161500
+DTEND;TZID=Europe/Helsinki:20270324T180000
+SUMMARY:L8 Differential Privacy for FL (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L8 stream + Q&A\, 
+ then TA session\; attack clip out.\nBlock 2: Make It Survive Audits (L7-L9
+ ).\nDeveloper's question: A verified "friend" receives my daily mean with 
+ a timestamp — can they locate me?\nChannel: https://www.youtube.com/@ale
+ xjung111\nDates and material: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L09@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270405T161500
+DTEND;TZID=Europe/Helsinki:20270405T180000
+SUMMARY:L9 Robust Aggregation (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L9 stream + projec
+ t progress and report workshop\; poisoning clip out.\nBlock 2: Make It Sur
+ vive Audits (L7-L9).\nDeveloper's question: Unverified device can report a
+ ny temperature — how many can the protocol survive?\nChannel: https://ww
+ w.youtube.com/@alexjung111\nDates and material: https://federatedlearninga
+ alto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L10@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270407T161500
+DTEND;TZID=Europe/Helsinki:20270407T180000
+SUMMARY:L10 Legal Frameworks for FL (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L10 stream + Q&A\,
+  then drop-in.\nBlock 3: Apply It to Healthcare (L10-L12).\nDeveloper's qu
+ estion: A temperature is not personal data — is a timestamped temperatur
+ e from a device? What does verification change?\nChannel: https://www.yout
+ ube.com/@alexjung111\nDates and material: https://federatedlearningaalto.g
+ ithub.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L11@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270412T161500
+DTEND;TZID=Europe/Helsinki:20270412T180000
+SUMMARY:L11 Federated Health Data Systems (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L11 stream + LIVE 
+ interview: GDPR and the AI Act (guest) + Project Garage 1.\nBlock 3: Apply
+  It to Healthcare (L10-L12).\nDeveloper's question: Which federated health
+ care systems are in use\, which studies use them\, and what may each site 
+ send and receive?\nChannel: https://www.youtube.com/@alexjung111\nDates an
+ d material: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-L12@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270414T161500
+DTEND;TZID=Europe/Helsinki:20270414T180000
+SUMMARY:L12 Towards Optimal Personal Healthcare (stream + Q&A)
+DESCRIPTION:Stream 16:15\, open Q&A 16:45 Helsinki time. L12 stream + Q&A +
+  Project Garage 2\; clustering clip out.\nBlock 3: Apply It to Healthcare 
+ (L10-L12).\nDeveloper's question: L11 showed what each hospital system let
+ s a site receive and return. My node has five ways to use its neighbours' 
+ messages in its local update — which of those systems carries each one?\
+ nChannel: https://www.youtube.com/@alexjung111\nDates and material: https:
+ //federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-live-00@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20261118T161500
+DTEND;TZID=Europe/Helsinki:20261118T171500
+SUMMARY:FL Live 00: Ask Me Anything about Federated Learning
+DESCRIPTION:Live on YouTube. Stream: https://www.youtube.com/watch?v=WhNRMq
+ tVXgM
+LOCATION:YouTube https://www.youtube.com/@alexjung111
+URL:https://www.youtube.com/watch?v=WhNRMqtVXgM
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-live-08@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270405T164500
+DTEND;TZID=Europe/Helsinki:20270405T174500
+SUMMARY:FL Live 08: FL Student Project: Progress and Report Workshop
+DESCRIPTION:Live on YouTube. Channel: https://www.youtube.com/@alexjung111
+LOCATION:YouTube https://www.youtube.com/@alexjung111
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-live-05@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270412T164500
+DTEND;TZID=Europe/Helsinki:20270412T174500
+SUMMARY:FL Live 05: GDPR and the AI Act for Federated Learning
+DESCRIPTION:Live on YouTube. Channel: https://www.youtube.com/@alexjung111
+LOCATION:YouTube https://www.youtube.com/@alexjung111
+URL:https://www.youtube.com/@alexjung111
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A1-opens@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:A1: Scope\, data and graph opens
+DESCRIPTION:L1-L3: define the application\, local datasets\, FL network\, G
+ TVMin objective\, local-only baseline\, validation set and loss function. 
+ 10 points. Brief and dates: https://federatedlearningaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A1-due@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:A1: Scope\, data and graph due
+DESCRIPTION:L1-L3: define the application\, local datasets\, FL network\, G
+ TVMin objective\, local-only baseline\, validation set and loss function. 
+ 10 points. Brief and dates: https://federatedlearningaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A2-opens@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:A2: Working algorithm opens
+DESCRIPTION:L4-L6: derive and implement a model-parameter update\; compare 
+ it with A1's local-only baseline. 10 points. Brief and dates: https://fede
+ ratedlearningaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A2-due@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:A2: Working algorithm due
+DESCRIPTION:L4-L6: derive and implement a model-parameter update\; compare 
+ it with A1's local-only baseline. 10 points. Brief and dates: https://fede
+ ratedlearningaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A3-opens@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:A3: FL-specific stress test opens
+DESCRIPTION:L7-L9: measure the effect of differences among local datasets\,
+  a poisoning attack\, differential privacy or limited communication\; just
+ ify one design choice. 10 points. Brief and dates: https://federatedlearni
+ ngaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A3-due@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:A3: FL-specific stress test due
+DESCRIPTION:L7-L9: measure the effect of differences among local datasets\,
+  a poisoning attack\, differential privacy or limited communication\; just
+ ify one design choice. 10 points. Brief and dates: https://federatedlearni
+ ngaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A4-opens@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:A4: Evaluation and deployment opens
+DESCRIPTION:L10-L12: compare models on the test set\, analyze computation a
+ nd communication costs\, check legal and deployment assumptions\, and outl
+ ine the report. 10 points. Brief and dates: https://federatedlearningaalto
+ .github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-A4-due@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:A4: Evaluation and deployment due
+DESCRIPTION:L10-L12: compare models on the test set\, analyze computation a
+ nd communication costs\, check legal and deployment assumptions\, and outl
+ ine the report. 10 points. Brief and dates: https://federatedlearningaalto
+ .github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-project-brief-and-topic-proposals@federatedlearningaalto.github.
+ io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Project: Project brief and topic proposals
+DESCRIPTION:Details: https://federatedlearningaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-first-report-and-code-submission@federatedlearningaalto.github.i
+ o
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Project: First report and code submission
+DESCRIPTION:Details: https://federatedlearningaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-peer-review-1@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270510
+SUMMARY:Project: Peer review 1
+DESCRIPTION:Anonymous peer review window. Details: https://federatedlearnin
+ gaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-second-submission-incl-recorded-talk@federatedlearningaalto.gith
+ ub.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Project: Second submission incl. recorded talk
+DESCRIPTION:Details: https://federatedlearningaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-peer-review-2@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270603
+SUMMARY:Project: Peer review 2
+DESCRIPTION:Anonymous peer review window. Details: https://federatedlearnin
+ gaalto.github.io/
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-review-meeting-1@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270531T161500
+DTEND;TZID=Europe/Helsinki:20270531T180000
+SUMMARY:Project: review meeting
+DESCRIPTION:Details: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-review-meeting-2@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270602T161500
+DTEND;TZID=Europe/Helsinki:20270602T180000
+SUMMARY:Project: review meeting
+DESCRIPTION:Details: https://federatedlearningaalto.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-easter-break@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270401
+SUMMARY:Easter break: nothing starts\, nothing is due
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0426@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270426T161500
+DTEND;TZID=Europe/Helsinki:20270426T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0428@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270428T161500
+DTEND;TZID=Europe/Helsinki:20270428T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0503@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270503T161500
+DTEND;TZID=Europe/Helsinki:20270503T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0505@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270505T161500
+DTEND;TZID=Europe/Helsinki:20270505T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0510@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270510T161500
+DTEND;TZID=Europe/Helsinki:20270510T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0512@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270512T161500
+DTEND;TZID=Europe/Helsinki:20270512T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0517@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270517T161500
+DTEND;TZID=Europe/Helsinki:20270517T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0519@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270519T161500
+DTEND;TZID=Europe/Helsinki:20270519T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0524@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270524T161500
+DTEND;TZID=Europe/Helsinki:20270524T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl2027-dropin-0526@federatedlearningaalto.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Helsinki:20270526T161500
+DTEND;TZID=Europe/Helsinki:20270526T180000
+SUMMARY:Drop-in support (project phase)
+DESCRIPTION:Booked slot\, no lecture. Details: https://federatedlearningaal
+ to.github.io/
+LOCATION:Jeti - A208d\, Aalto University (Otaniemi)
+URL:https://federatedlearningaalto.github.io/
+END:VEVENT
+END:VCALENDAR
