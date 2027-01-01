@@ -29,7 +29,7 @@
   "courseCode": "CS-E4740",
   "url": "https://federatedlearningaalto.github.io/",
   "image": "https://federatedlearningaalto.github.io/og-card.png",
-  "description": "A graduate course on federated learning: training machine learning models across devices that never share their raw data. Covers the empirical-graph formulation, generalized total variation minimization, FedGD and FedAvg, federated clustering, robustness to poisoning, differential privacy, and the GDPR and EU AI Act obligations that apply to federated systems.",
+  "description": "A graduate course on federated learning: training machine learning models across devices that never share their raw data. Covers the FL network as a graph, generalized total variation minimization, FedAvg, FedGD and FedProx as its special cases, robustness to poisoning, differential privacy, the GDPR and EU AI Act obligations that apply to federated systems, and the federated systems running between hospitals today.",
   "inLanguage": "en",
   "isAccessibleForFree": true,
   "teaches": ["federated learning", "distributed optimization", "differential privacy", "privacy-preserving machine learning"],
@@ -129,17 +129,22 @@ follow-along track</a>. It takes a minute and carries no obligation.</li>
 
 <h2 id="description">Catalog description</h2>
 
-<p>Federated learning trains machine learning models across many devices that never share
-their raw data. The course builds it from a single design principle: a federated system
-is a graph whose nodes hold local datasets, and the algorithms &mdash; FedGD, FedAvg,
-FedProx, clustered federated learning &mdash; follow from applying different optimization
-methods to generalized total variation minimization over that graph.</p>
+<p>Federated learning (FL) trains machine learning models collaboratively on decentralized
+data and computation. This course represents an FL system as an undirected weighted graph,
+the FL network. Each node runs a local ML method on its own local dataset and on the
+information it receives from its neighbours.</p>
 
-<p>The course then takes the parts that actually stop practitioners: how many training
-rounds buy how much accuracy, how to find which devices should learn together when you
-cannot see their data, how many malicious participants a protocol survives, what
-differential privacy costs in utility, and when an exchanged model parameter is still
-personal data under the GDPR and the EU AI Act.</p>
+<p>The design principle of the course is generalized total variation minimization (GTVMin).
+GTVMin couples the training of local models by penalizing, across each edge, the discrepancy
+between neighbouring models: the distance between their parameters or, when nodes use
+different models, the disagreement of their predictions on a shared test set. Widely used FL
+methods such as FedAvg, FedGD and FedProx arise as special cases of GTVMin solved by
+different optimization methods.</p>
+
+<p>Students learn to analyze the robustness of FL systems against cyber-attacks, to measure
+and ensure privacy protection, and to apply the legal frameworks that regulate FL systems.
+The final lectures take the course to healthcare: the federated systems that run between
+hospitals today, and how the course&rsquo;s algorithms map onto them.</p>
 
 <h2 id="objectives">Objectives</h2>
 
@@ -235,10 +240,10 @@ through Sisu or through Unite!.</p>
 <div class="tablewrap">
 <table>
 <tr><th scope="col">Project assignment</th><th scope="col">Lectures</th><th scope="col">Opens</th><th scope="col">Due</th></tr>
-<tr><td>A1 · Scope, data and graph</td><td>L1&ndash;L3: define the chosen application, local datasets, graph, GTVMin objective, local baseline and evaluation target</td><td>Monday 1 March 2027</td><td>Sunday 21 March 2027</td></tr>
-<tr><td>A2 · Working algorithm</td><td>L4&ndash;L6: derive and implement an update for the chosen model; reuse A1's local baseline in a first FL comparison</td><td>Wednesday 10 March 2027</td><td>Sunday 4 April 2027</td></tr>
-<tr><td>A3 · FL-specific stress test</td><td>L7&ndash;L9: test one relevant heterogeneity, privacy, adversarial or communication constraint and defend the design choice</td><td>Monday 22 March 2027</td><td>Sunday 18 April 2027</td></tr>
-<tr><td>A4 · Evaluation and deployment</td><td>L10&ndash;L12: complete comparative experiments, cost analysis, legal/deployment check and report skeleton</td><td>Wednesday 7 April 2027</td><td>Sunday 25 April 2027</td></tr>
+<tr><td>A1 · Scope, data and graph</td><td>L1&ndash;L3: define the application, local datasets, FL network, GTVMin objective, local-only baseline, validation set and loss function</td><td>Monday 1 March 2027</td><td>Sunday 21 March 2027</td></tr>
+<tr><td>A2 · Working algorithm</td><td>L4&ndash;L6: derive and implement a model-parameter update; compare it with A1's local-only baseline</td><td>Wednesday 10 March 2027</td><td>Sunday 4 April 2027</td></tr>
+<tr><td>A3 · FL-specific stress test</td><td>L7&ndash;L9: measure the effect of differences among local datasets, a poisoning attack, differential privacy or limited communication; justify one design choice</td><td>Monday 22 March 2027</td><td>Sunday 18 April 2027</td></tr>
+<tr><td>A4 · Evaluation and deployment</td><td>L10&ndash;L12: compare models on the test set, analyze computation and communication costs, check legal and deployment assumptions, and outline the report</td><td>Wednesday 7 April 2027</td><td>Sunday 25 April 2027</td></tr>
 </table>
 </div>
 <!-- END generated:assignments -->
